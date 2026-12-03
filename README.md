@@ -1,79 +1,114 @@
-# Hi, I'm Tejas Choudhar 👋
+<div align="center">
 
-**AI/ML Student | Full-Stack Developer | Product Builder**
+# Tejas Choudhar
 
-I'm interested in Artificial Intelligence, Machine Learning and building practical software products. I enjoy transforming ideas into functional applications, exploring new technologies and solving real-world problems through software.
+### AI/ML Student · Full-Stack Developer · Product Builder
 
-## About Me
+*Building practical software, one project at a time.*
 
-- 🎓 Currently pursuing engineering with an interest in AI and ML.
-- 💻 Experienced in building and deploying full-stack web applications.
-- 🚀 Creator of System Window, an RPG-inspired personal development platform.
-- 🌱 Currently expanding my knowledge of AI, ML and software development.
-- 🎯 Focused on building impactful projects and gaining professional experience.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tejas-choudhar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%20tejas-choudhar-3a67a534b)
 
-## Featured Projects
-
-### 🚀 System Window
-
-An RPG-inspired life management platform that gamifies personal development, productivity, health, learning and wealth management.
-
-- Independently developed and deployed.
-- Used by a small group of real users.
-- Built with React, Firebase and Vite.
-- Private source code with a public product showcase.
-
-[Product Showcase](https://github.com/Tejaz-ai/system-window-showcase) | [Live Application](https://system-window-pi.vercel.app/) (invitation-only access)
-
-### 🎓 TechPath
-
-A collaborative full-stack educational platform providing AI engineering roadmaps, career guidance, an AI chatbot and resume-building tools.
-
-- Major contribution to frontend development and backend development.
-- Project stack: JavaScript, Node.js, Express, MongoDB and Groq API.
-
-[Repository](https://github.com/YashArjunBilange/TechPath) | [Live Application](https://aitechpath.onrender.com)
-
-## Academic Projects
-
-| Project | Description |
-|---|---|
-| [CineMatch](https://github.com/Tejaz-ai/cinematch) | Content-based movie recommendation system using NLP, TF-IDF and cosine similarity. |
-| [Fake Job Detection](https://github.com/Tejaz-ai/Fake-job-detection) | Machine learning project for identifying fraudulent job postings using text classification. |
-
-## Technical Skills
-
-**Programming Languages**
-
-Python · JavaScript
-
-**Web Development**
-
-HTML · CSS · React · Node.js · Express.js · Streamlit
-
-**Artificial Intelligence & Machine Learning**
-
-Scikit-learn · NLP · Pandas · NumPy · TF-IDF · Classification · Recommendation Systems
-
-**Database & Cloud**
-
-Firebase · MongoDB
-
-**Developer Tools & Deployment**
-
-Git · GitHub · Jupyter Notebook · Vite · Vercel · Render
-
-## Currently Exploring
-
-- Advanced machine learning and deep learning
-- Generative AI and large language models
-- End-to-end AI application development
-- Scalable software architecture
-
-## Connect With Me
-
-[LinkedIn](https://www.linkedin.com/in/%20tejas-choudhar-3a67a534b) | [GitHub](https://github.com/Tejaz-ai)
+</div>
 
 ---
 
-*Learning continuously. Building consistently. Improving with every project.*
+### About me
+
+I'm an engineering student interested in **artificial intelligence, machine learning, and full-stack software development**. I like turning ideas into real applications—from a gamified personal development platform to educational tools and NLP projects.
+
+- 🚀 Built and deployed **System Window**, an RPG-inspired life management application.
+- 🤝 Contributed substantially to frontend and backend development for **TechPath**, a collaborative college project.
+- 🧠 Exploring end-to-end AI applications, deep learning, and generative AI.
+- 🎯 Growing my skills through projects, experimentation, and real-world development.
+
+### Tech stack
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-222222?style=flat-square&logo=express&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+</div>
+
+### Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎮 System Window
+
+**Independent product · Deployed**
+
+An RPG-inspired life management application with quests, XP, streaks, analytics, learning, health, and financial tracking.
+
+**Stack:** React · Firebase · Vite
+
+[Product showcase](https://github.com/tejas-choudhar/system-window-showcase) · [Live app](https://system-window-pi.vercel.app/)
+
+<sub>Source code is private. Live app access is invitation-only.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### 🎓 TechPath
+
+**Collaborative college project · Deployed**
+
+An AI engineering learning and career guidance platform with year-wise roadmaps, an AI chatbot, and resume-building tools.
+
+**My role:** Major frontend contribution and backend development.
+
+**Stack:** JavaScript · Node.js · Express · MongoDB · Groq
+
+[Repository](https://github.com/YashArjunBilange/TechPath) · [Live site](https://aitechpath.onrender.com)
+
+</td>
+</tr>
+</table>
+
+### AI & machine learning projects
+
+| Project | Focus | Links |
+| --- | --- | --- |
+| **CineMatch** | Content-based recommendations using TF-IDF and cosine similarity | [Code](https://github.com/tejas-choudhar/cinematch) · [Demo](https://cinematchshows.streamlit.app/) |
+| **Fake Job Detection** | NLP and supervised classification of job postings | [Code](https://github.com/tejas-choudhar/Fake-job-detection) |
+
+### GitHub activity
+
+<div align="center">
+
+<img alt="GitHub contribution and repository statistics" src="https://github-readme-stats.vercel.app/api?username=tejas-choudhar&show_icons=true&hide_border=true&theme=transparent" height="165" />
+<img alt="Most-used languages across public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejas-choudhar&layout=compact&hide_border=true&theme=transparent" height="165" />
+
+</div>
+
+<sub>Statistics are generated by a third-party service and may be temporarily unavailable. Language statistics reflect GitHub repository content, not proficiency.</sub>
+
+### What's next
+
+I'm continuing to learn and build in **AI/ML, generative AI, and full-stack development**. Future projects will be added here as they're completed.
+
+---
+
+<div align="center">
+
+**Interested in collaborating or discussing a project?**
+
+[Connect on LinkedIn](https://www.linkedin.com/in/%20tejas-choudhar-3a67a534b) · [Explore my repositories](https://github.com/tejas-choudhar?tab=repositories)
+
+</div>
